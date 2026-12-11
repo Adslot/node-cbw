@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 26.15.0
           registry-url: https://registry.npmjs.org
-      - run: npm install -g npm@11.21.3 --update-notifier=false
-      - run: npm ci --update-notifier=false
+      - run: npm install -g npm@11.21.3 --ignore-scripts --update-notifier=false
+      - run: npm ci --ignore-scripts --update-notifier=false
       - run: npm test
       - run: npm publish --update-notifier=false
